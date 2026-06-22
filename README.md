@@ -45,5 +45,3 @@ The insights generated from this dashboard can help improve academic performance
 * Motivation Level Insights
 * Gender-wise Performance Comparison
 * Dynamic Filters and Slicers
-
-nshots here)
